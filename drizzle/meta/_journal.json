@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774422343369,
+      "tag": "0000_steep_blue_shield",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1774422472188,
+      "tag": "0001_woozy_adam_warlock",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1774422492972,
+      "tag": "0002_cuddly_wild_child",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1774423830205,
+      "tag": "0003_fast_chat",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1774435200000,
+      "tag": "0004_workspace_settings_and_debate_role",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1774442400000,
+      "tag": "0005_expand_avatar_columns",
+      "breakpoints": true
+    }
+  ]
+}
